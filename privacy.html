@@ -51,12 +51,18 @@
   how many students came from Instagram. They are never shown on your profile or to other
   users, and never shared or sold.</p>
 
-  <p><strong>Groups.</strong> The groups you create or join, the messages you send in a group's
-  chat, the lists you share with a group, the combined lists a group makes, and what's been ticked
-  off them.</p>
+  <p><strong>Groups.</strong> The groups you create or join, the messages you type and the quick
+  chats you send in a group's chat, your replies and emoji reactions, and the lists you share with a
+  group. Also the combined lists a group makes and what's been ticked off them, the order time a
+  group sets, and what's entered to settle up: who paid, the receipt total, and who has paid them
+  back. We also store when you last had each group's chat open, so we can show what's unread and not
+  notify you about a chat you're already looking at. While you type, the other members can see that
+  you're typing; we don't store that, or anything you type but don't send.</p>
 
   <p><strong>Community activity.</strong> Which creators you follow, which communities you browse,
-  and any reports or blocks you submit through the app's moderation tools.</p>
+  and any reports or blocks you submit through the app's moderation tools. When you report a group
+  message, we save a copy of what it said and who sent it, so we can review it even if the sender
+  takes it back. We delete that copy 90 days after we close the report.</p>
 
   <p><strong>Feedback.</strong> What you send through "Send feedback" (including any screenshots
   you attach) and your answers to the app's short check-ins (asked after you place an order, or
@@ -66,8 +72,9 @@
   service (Apple's, on an iPhone) gives DormChef an address for that phone. We store that address,
   the encryption keys that come with it, your browser and device type, which kinds of
   notifications you've switched on or off, and a short record of what we sent and when. They're
-  used only to send what you asked for: messages in your groups, group invites, new followers,
-  saves of your meals, and a Sunday reminder to plan your week. Apart from a test you ask for
+  used only to send what you asked for: messages, reactions and order reminders in your
+  groups, group invites, new followers, saves of your meals, and a Sunday reminder to plan your week.
+  One "Messages" switch turns all group chat notifications on or off. Apart from a test you ask for
   yourself, nothing is sent between 11 pm and 8 am Eastern.</p>
 
   <p><strong>How the app is used.</strong> DormChef keeps its own simple records of a few actions,
@@ -100,8 +107,11 @@
     <tr><td>Following someone, or saving one of their recipes</td>
         <td>That person: they see your username in their Activity. Your list of saved recipes
         itself is only shown to you</td></tr>
-    <tr><td>Group chat messages, lists you share with a group, and the group's combined lists</td>
-        <td>The members of that group</td></tr>
+    <tr><td>Group chat messages, replies and reactions, lists you share with a group, the group's
+        combined lists, order times and settling up</td>
+        <td>The members of that group, including people who join later</td></tr>
+    <tr><td>A group message someone reports</td>
+        <td>The DormChef team, as well as the group</td></tr>
     <tr><td>Your own grocery lists, meal plans, pantry, food log, onboarding preferences</td>
         <td>Only you (unless you share a list with a group)</td></tr>
     <tr><td>Your age, gender, and how you heard about DormChef</td>
@@ -129,16 +139,27 @@
         a real, safe recipe that follows our rules. The check can approve a meal; if it isn't sure,
         a person on the DormChef team decides. We don't send your name, handle or email. Meals you
         keep private aren't checked.</li>
+    <li><strong>Group chats.</strong> Messages are stored on our servers so everyone in the group
+        can read them. They are not end-to-end encrypted. We don't read group chats as a routine; the
+        DormChef team looks at a message when someone reports it, or when we need to fix a problem,
+        keep people safe, or follow the law. We don't use your messages for advertising, and we don't
+        send them to our AI provider.</li>
+    <li><strong>Blocking abusive words.</strong> Before a typed message is sent, or a meal is shared,
+        it is checked automatically against a short list of slurs and abusive phrases. A message that
+        matches isn't sent or saved, and a meal that matches can't be shared until it's changed.</li>
     <li><strong>Nutrition estimates.</strong> Ingredient names are looked up in the USDA
         FoodData Central database, a public U.S. government nutrition database.</li>
     <li><strong>Notifications.</strong> When something you asked to hear about happens, DormChef
         sends a short notification (for example "Alex: Ordering tonight, add your list") to your
         phone through its push service. It's encrypted on the way, so the push service can't
-        read it.</li>
+        read it. A message notification shows who wrote it and the start of what they said, so it may
+        be readable on your lock screen. Your phone's settings can hide previews.</li>
     <li><strong>Sending a list to a store.</strong> When you tap to send a list to Walmart,
         Instacart or another store or delivery service, DormChef opens that service with your
         items (as product numbers or search words), or copies them for you to paste there. From there you're on their service and under their privacy
-        policy. DormChef doesn't see your cart, your order, or your payment details.</li>
+        policy. DormChef doesn't see your cart, your order, or your payment details.
+        If your group uses Settle up, we only know the total and the ticks that members enter
+        themselves.</li>
   </ul>
 
   <h2>Services we rely on</h2>
@@ -172,8 +193,14 @@
   saved meals, grocery lists, meal plans, pantry, food log, preferences, your answers about yourself, follows, community
   memberships, group memberships and your group messages, your two-step sign-in settings, your notification settings, phone
   addresses and the record of what was sent, and your feedback and any screenshots you attached to it. There's no waiting
-  period and nothing to email us about; it takes effect immediately and can't be undone. Leaving a
-  group also deletes the messages you sent in it.</p>
+  period and nothing to email us about; it takes effect immediately and can't be undone. You can take
+  back a message you typed by holding it and choosing Unsend, which deletes it for everyone in the
+  group. Leaving a group deletes the messages and reactions you sent in it. Past combined orders,
+  including totals and what was marked as paid, stay with the group.</p>
+
+  <p>One thing can be kept after deletion: if someone reported a group message you sent, the copy
+  saved with that report, along with your account's random ID number. We keep that copy only for
+  safety and moderation, and delete it 90 days after we close the report.</p>
 
   <p>To stop notifications without deleting anything, use <strong>Settings → Notifications</strong>
   in the app, or your phone's own notification settings. Signing out also stops them on that
